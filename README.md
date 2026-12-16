@@ -18,5 +18,5 @@
 ---
 
 ### 📬 Связь и обратная связь
-* 💬 **Telegram:** [@labs_work](https://t.me/labs_work)
+* 💬 **Telegram:** [@labs_work](https://t.me/malyanovlabs)
 * 🐛 **Сообщить об ошибке или предложить идею:** через вкладку **Issues** в нужном репозитории.
