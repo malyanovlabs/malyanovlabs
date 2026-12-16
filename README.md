@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Привет! Это Malyanov Labs
 
-<!--
-**malyanovlabs/malyanovlabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разработка прикладных программ, утилит и инструментов для **Windows** и **Android**, а также автоматизация рабочих процессов.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Мои проекты
+
+* 🛡️ **[Pereval (Перевал)](https://github.com/malyanovlabs/pereval)** — кроссплатформенный клиент (PC, Android) для организации защищённого сетевого соединения и обеспечения приватности трафика. 👉 **[Скачать установщики (.exe / .apk)](https://github.com/malyanovlabs/pereval/releases)**
+
+---
+
+### 📦 Как скачать программы
+1. Выберите нужный проект из списка выше (или во вкладке **Repositories**).
+2. Перейдите в раздел **Releases** справа на странице проекта.
+3. Скачайте готовый установщик под вашу систему (`.exe` для Windows или `.apk` для Android).
+
+---
+
+### 📬 Связь и обратная связь
+* 💬 **Telegram:** [@labs_work](https://t.me/labs_work)
+* 🐛 **Сообщить об ошибке или предложить идею:** через вкладку **Issues** в нужном репозитории.
